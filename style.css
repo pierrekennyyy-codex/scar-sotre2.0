@@ -1,0 +1,743 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*------------------------Objectif: styliser ma barre de navigation et gerer le responsive-------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+
+header{
+    width: 100%;
+    height: 70px;
+    position: sticky;
+    top: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    background-color: white;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 7px;
+}
+
+.logo span{
+    color: darkblue;
+}
+
+.logo div{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 30px;
+}
+
+header ul li{
+    list-style: none;
+    background: none;
+}
+
+header ul a{
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    transition: 0.6s;
+}
+
+header ul a:hover{
+    background-color: black;
+    color: white;
+}
+
+header button{
+    border-radius: 10px;
+    padding: 8px;
+    color: black;
+    background-color: white;
+    border-radius: 1px solid black;
+    transition: 0.5s;
+}
+
+header button:hover{
+    color: white;
+    background-color: black;
+    border-radius: none;
+    cursor: pointer;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+header button span{
+    background-color: darkred;
+    padding: 5px 8px;
+    color: white;
+    font-weight: bold;
+    border-radius: 7px;
+    position: relative;
+    left: 5px;
+    top: 10px;
+}
+
+header button i{
+    font-size: 18px;
+}
+
+#bars{
+    visibility: hidden;
+}
+
+@media(max-width: 768px){
+    header ul{
+        background-color: white;
+        width: 100%;
+        margin-left: -5%;
+        padding-left: 5%;
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        text-align: start;
+        justify-content: center;
+        top: 70px;
+        left: -100%;
+        transition: 0.5s;
+        z-index: 999;
+        padding: 20px 5%;
+    }
+
+    header{
+        z-index: 1000;
+    }
+
+    .activebar{
+        left: 5%;
+    }
+
+    header button{
+        position: fixed;
+        top: 450px;
+        right: 7%;
+        color: white;
+        background-color: blue;
+        border: none;
+        height: 50px;
+    }
+
+    header button span{
+        background-color: darkorange;
+        color: black;
+    }
+
+    #bars{
+        visibility: visible;
+        position: fixed;
+        top: 30px;
+        right: 5%;
+        cursor: pointer;
+        transition: 0.5s;
+        font-size: 20px;
+        z-index: 10000;
+    }
+
+}
+
+/*------------------------Objectif: styliser ma page  d'acceui et gerer le responsive-------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+
+.hero{
+    width: 100%;
+    height: 630px;
+    background-color: none;
+    margin-top: 0;
+}
+
+.acceuil1{
+    text-align: center;
+    height: 75%;
+    width: 100%;
+    background-image: url(1774914471355.jpg);
+    background-position: center;
+    background-size: cover;
+    color: whitesmoke;
+    padding-top: 160px;
+    text-shadow: 0 2px 7px black;
+    margin-top: 0;
+}
+
+.acceuil2{
+    height: 25%;
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+    background-color: whitesmoke;
+}
+
+/*------------------------Objectif: Qui sommes nous???????????????????????????????????????-------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+.propos{
+    width: 100%;
+    height: 600px;
+    background-color: whitesmoke;
+}
+
+.intro{
+    text-align: center;
+    text-transform: uppercase;
+    color: darkcyan;
+}
+
+.intro span{
+    color: darkblue;
+}
+
+.reel{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 25px 5%;
+    height: 95%;
+}
+
+.reel .left{
+    width: 60%;
+    height: 100%;
+}
+
+.reel .left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+.reel .right{
+    width: 40%;
+    height: 100%;
+    padding-left: 5%;
+}
+
+.valeur{
+    width: 100%;
+    height: 30%;
+    display: grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+    grid-gap: 10px;
+}
+
+.valeur .lesvaleurs{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.lesvaleurs i{
+    color: darkblue;
+    font-size: 30px;
+}
+
+.reel .right h1{
+    color: black;
+    margin-bottom: 5px;
+}
+
+.reel .right h3{
+    color: darkblue;
+    text-transform: uppercase;
+}
+
+.reel .right h2{
+    color: black;
+    margin-top: 50px;
+}
+
+.btns{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 15px;
+    margin-top: 10px;
+}
+
+.btns button{
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.btn1{
+    background-color: blue;
+    color: white;
+    transition: 0.5s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn1:hover{
+    background-color: darkblue;
+    color: whitesmoke;
+}
+
+.btn2{
+    background-color: white;
+    color: darkblue;
+    transition: 0.5s;
+    cursor: pointer;
+    border: 1px solid darkblue;
+}
+
+.btn2:hover{
+    background-color: darkblue;
+    color: white;
+}
+
+@media(max-width: 768px){
+    .reel{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        background: none;
+    }
+
+    .reel .left{
+        width: 100%;
+    }
+
+    .reel .right{
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .reel .right h2{
+        margin-bottom: 10px;
+    }
+}
+
+/*------------------------Objectif: Services???????????????????????????????????????-------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+.service{
+    margin-top: 60px;
+    padding: 0 5%;
+    width: 100%;
+}
+
+.tete{
+    display: flex;
+    align-items: center;
+}
+
+.search{
+    position: relative;
+    left: 60%;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    z-index: -1000;
+}
+
+.search input{
+    padding: 7px 10px;
+    border-radius: 7.5px 0 0 7.5px;
+}
+
+.search button{
+    padding: 7px 10px;
+    border-radius:  0 7.5px 7.5px 0;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.search button:hover{
+    background: linear-gradient(rgb(90, 90, 90),black);
+    color: white;
+}
+
+.productlist{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 20px;
+    margin-top: 20px;
+}
+
+.productlist .prod{
+    height: 400px;
+    padding: 5px;
+}
+
+.prod img{
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.texte{
+    height: 35%;
+    width: 100%;
+}
+
+.texte i{
+    color: darkcyan;
+}
+
+.price{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.boutons{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+}
+
+.boutons button{
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.boutons .btn11{
+    background-color: white;
+    color: darkcyan;
+    transition: 0.5s;
+    border: 1px solid darkcyan;
+}
+
+.boutons .btn11:hover{
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.boutons .btn22{
+    background-color: darkcyan;
+    color: white;
+    transition: 0.5s;
+    border: none;
+}
+
+.boutons .btn22:hover{
+    background-color: black;
+    color: white;
+}
+
+@media(max-width: 768px){
+    .service{
+        position: relative;
+        top: 500px;
+    }
+
+    .tete{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .search{
+        position: relative;
+        left: 0;
+    }
+
+    .productlist{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .boutons{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .boutons button{
+        width: 100%;
+    }
+
+    .service h3{
+        text-align: center;
+    }
+}
+
+/*------------------------Objectif: contact-----------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+.contact{
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(rgb(10, 15, 15), black);
+    color: white;
+    padding: 0 2.5%;
+    padding-top: 35px;
+}
+
+.lescontacts{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.lescontacts .div2{
+    width: 30%;
+}
+
+.lescontacts input{
+    width: 300px;
+    padding: 10px;
+}
+
+
+.lescontacts button{
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+
+.lescontacts button:hover{
+    background-color: white;
+    color: black;
+}
+
+/*------------------------Objectif: Footer-----------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+
+footer{
+    width: 100%;
+    height: 350px;
+    padding: 0 5%;
+}
+
+footer section{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .link{
+    width: 30%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.link ul li{
+    list-style: none;
+}
+
+.link ul a{
+    text-decoration: none;
+    color: gray;
+}
+
+.fini{
+    text-align: center;
+    border-top: 1px solid gray;
+    color: gray;
+    padding-top: 10px;
+}
+
+.social div a{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.social h3{
+    margin-bottom: 10px;
+}
+
+/*------------------------Objectif: panier-----------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*//*------------------------Objectif: contact-----------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------*/
+
+.grandpanier{
+    width: 500px;
+    height: 615px;
+    background-color: white;
+    position: fixed;
+    top: 75px;
+    right: -150%;
+    transition: 0.5s;
+}
+
+.panier2{
+    position: fixed;
+    top: 75px;
+    right: 5%;
+}
+
+.grandpanier .top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    background-color: black;
+    color: white;
+    padding: 7.5px 0;
+}
+
+.grandpanier .top i{
+    position: relative;
+    left: 165px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.grandpanier .top i:hover{
+    color: darkred;
+}
+
+.grandproduct{
+    width: 100%;
+    height: 80%;
+    background-color: aquamarine;
+    overflow: auto;
+}
+
+.smallproduct{
+    width: 100%;
+    height: 650px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.smallproduct .product img{
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+}
+
+.smallproduct .product{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+    background-color: ghostwhite;
+    border-top: 0.5px solid rgb(218, 218, 218);
+    border-bottom: 0.5px solid rgb(218, 218, 218);
+}
+
+.fa-trash{
+    position: relative;
+    left: 10px;
+    font-size: 20px;
+    transition: 0.5s;
+}
+
+.fa-trash:hover{
+    color: darkred;
+    cursor: pointer;
+}
+
+.smallproduct .product button{
+    padding: 3px;
+    border-radius: 5px;
+    color: white;
+    transition: 0.5s;
+    border: none;
+}
+
+.qntt{
+    padding: 5px;
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+}
+
+.moins{
+    background-color: black;
+    cursor: pointer;
+}
+
+.moins:hover{
+    background-color: darkred;
+}
+
+.plus{
+    background-color: black;
+    cursor: pointer;
+}
+
+.plus:hover{
+    background-color: darkgreen;
+}
+
+
+
+
+.total{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.fin{
+    height: 10%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.fin button{
+    background-color: black;
+    color: white;
+}
+
+#annuler:hover{
+    background-color: darkred;
+}
+
+#valider:hover{
+    background-color: darkgreen;
+}
